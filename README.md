@@ -20,6 +20,28 @@ boundaries.
 On this branch the Mirage, FlashMoE and LUCE artifacts are all replaced by
 proofs from the clean-room RESOLVE proof pipeline (sections below).
 
+## The proofs are of the fixed kernels
+
+A proof only goes through once the kernel is correct, so every optimized
+program proved here includes the fixes for the bugs RESOLVE found. The bugs
+themselves were found by RESOLVE's testing and by earlier proof attempts on
+the unfixed kernels, and you will not find them in this repository.
+
+- **Mirage:** the reduced kernels in `kernels/` are repaired revisions of
+  Mirage at the commit in [`sources.json`](sources.json). The `argmax` starts
+  from −∞ and handles NaN (the fix in
+  [mirage-project/mirage#793](https://github.com/mirage-project/mirage/pull/793)),
+  and attention masks by adding BF16's smallest finite value, as Hugging Face
+  does, instead of skipping scores equal to −50000
+  ([mirage-project/mirage#840](https://github.com/mirage-project/mirage/pull/840)).
+- **LUCE:** the official Lucebox megakernel at `0f212ac`, which includes the
+  merged fixes [#761](https://github.com/Luce-Org/lucebox/pull/761),
+  [#804](https://github.com/Luce-Org/lucebox/pull/804) and
+  [#1026](https://github.com/Luce-Org/lucebox/pull/1026).
+- **FlashMoE:** upstream FlashMoE with
+  [osayamenja/FlashMoE#32](https://github.com/osayamenja/FlashMoE/pull/32)
+  applied, which makes capacity routing deterministic.
+
 ## Mirage: clean-room RESOLVE pipeline proof
 
 On this branch the Mirage artifacts are replaced by the proof produced by the
