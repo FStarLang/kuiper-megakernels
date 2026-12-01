@@ -12,3 +12,7 @@ let base r =
 let optimized r =
   R.optimized r;
   V.program_to_typed r.O.input0 r.O.input1 r.O.input2 (O.output0 r) (O.output1 r)
+
+let same_guarantee rb ro =
+  base rb;
+  optimized ro
