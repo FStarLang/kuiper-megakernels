@@ -3,7 +3,7 @@
 **Start here:** `proofs/<project>-spec/KPlay.Spec.Review.fsti` states, for both
 roles, the guarantee over the typed specification `KPlay.Spec` (records,
 named reference equations, typed `postcondition`, in the form of
-`review/checked-kernel-specs`). `KPlay.Spec.Bridge.program_postcondition_iff`
+[PR #1](https://github.com/FStarLang/kuiper-megakernels/pull/1)). `KPlay.Spec.Bridge.program_postcondition_iff`
 proves that typed postcondition equivalent to the flat `program_postcondition`
 used below, given buffer lengths. The flat reviews below are what the typed ones
 are built from.
