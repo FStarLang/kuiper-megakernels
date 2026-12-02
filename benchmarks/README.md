@@ -64,7 +64,8 @@ is retained, not counted as successful. The runner correctly exited nonzero.
 [proof-checks.json](proof-checks.json) is the original complete record, including
 that failure and its original source hash. The narrowly scoped proof adjustment
 is described in [CLAIMS.md](../CLAIMS.md) and
-[replay-adjustments.patch](../replay-adjustments.patch).
+[replay-adjustments.patch](https://github.com/FStarLang/kuiper-megakernels/blob/718a5644fe6642e0b656ede3fe15d81fbbacec47/replay-adjustments.patch)
+(removed when the clean-room Mirage proof replaced these artifacts).
 Times below are **first-sweep measurements**, not a fabricated all-pass batch.
 The six complete-program cases together took 5,206.6 s (86.8 min);
 the tightness cases took 198.8 s (3.3 min), excluding setup.
