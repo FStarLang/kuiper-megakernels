@@ -17,7 +17,7 @@ The support-library and CUDA payloads and historical timing records are
 unchanged. Proofs are now grouped by kernel with one shared specification,
 as described below. See [NOTICE.md](NOTICE.md) for attribution and licensing
 boundaries.
-On this branch the Mirage, FlashMoE and LUCE artifacts are all replaced by
+In this repo the Mirage, FlashMoE and LUCE artifacts are all replaced by
 proofs from the clean-room RESOLVE proof pipeline (sections below).
 
 ## The proofs are of the fixed kernels
@@ -44,9 +44,8 @@ the unfixed kernels, and you will not find them in this repository.
 
 ## Mirage: clean-room RESOLVE pipeline proof
 
-On this branch the Mirage artifacts are replaced by the proof produced by the
-clean-room RESOLVE proof pipeline
-([`src/KPlay/proof_pipeline`](https://github.com/msr-central/resolve/tree/main/src/KPlay/proof_pipeline)).
+In this repo the Mirage artifacts are replaced by the proof produced by the
+clean-room RESOLVE proof pipeline.
 The agents saw only the reduced CUDA, the PyTorch reference and the Kuiper
 library. They had no access to earlier Mirage proofs, including the former
 Mirage artifacts here. The selected Qwen3-0.6B kernel is proved for both roles,

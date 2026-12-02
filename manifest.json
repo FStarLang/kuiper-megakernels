@@ -1096,7 +1096,7 @@
     "kernels/mirage-program-optimized.cu": "534f3a8c665e7707c030e0b690b4ed66c5337eb3edad821fda162a92f17557a8",
     "kernels/mirage-projection-base.cu": "7455a3e886fe7e165f51bcfe97cd054a26bc330d89604c39ed7ba634e092511a",
     "kernels/mirage-projection-optimized.cu": "e0bc74e947cda504076ecea02093f2cb56121e753236dfc4597ec5d691fcb2e7",
-    "proofs/REVIEW-CATALOG.md": "28d9bdb58682ca0fe79918f525b12c7d32bef07fb5a5eb1f8572fd359372b7ac",
+    "proofs/REVIEW-CATALOG.md": "9512c862c4c27bb55f78473face73a5eb679a7378500ab448b268a0c25177c1a",
     "proofs/flashmoe-argmax/base/KPlay.Functional.fst": "a87b8443911cbc8ec127b2a0d80fe56aa437a2a554871329567b31adf71426ca",
     "proofs/flashmoe-argmax/base/KPlay.Functional.fsti": "220e338ba187d23ce8c154d1d1296178475f7c605b5a9b7dfb55e0b144b3fab9",
     "proofs/flashmoe-argmax/optimized/KPlay.Functional.fst": "664f572e0804f8ad754177cc342b1ebd2d4c90321257459a82c174ee5c92604b",
