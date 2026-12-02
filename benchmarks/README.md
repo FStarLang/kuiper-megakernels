@@ -66,7 +66,8 @@ that failure and its original source hash. The narrowly scoped proof adjustment
 is described in [CLAIMS.md](../CLAIMS.md) and
 [replay-adjustments.patch](https://github.com/FStarLang/kuiper-megakernels/blob/718a5644fe6642e0b656ede3fe15d81fbbacec47/replay-adjustments.patch)
 (removed when the clean-room Mirage proof replaced these artifacts).
-Times below are **first-sweep measurements**, including the failure above.
+Times below are **first-sweep measurements**, including the failed`
+mirage-decoder-optimized` attempt.
 The six complete-program cases together took 5,206.6 s (86.8 min);
 the tightness cases took 198.8 s (3.3 min), excluding setup.
 
